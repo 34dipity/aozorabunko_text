@@ -1,4 +1,4 @@
-module github.com/P4suta/aozorabunko_text
+module github.com/34dipity/aozorabunko_text
 
 go 1.26.0
 

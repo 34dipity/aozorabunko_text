@@ -45,6 +45,6 @@ It skips existing output files.
 ## Source recovery
 
 Automatic updates require a verified source for the original ZIP archives.
-[Issue 9](https://github.com/P4suta/aozorabunko_text/issues/9) tracks that work.
+[Issue 9](https://github.com/34dipity/aozorabunko_text/issues/9) tracks that work.
 The existing texts form a stored snapshot rather than a live mirror.
 Review each work's source and original usage terms before redistributing it.
