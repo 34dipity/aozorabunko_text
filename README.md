@@ -12,7 +12,7 @@ See the [usage guide](docs/usage.md) for the directory layout, checks, and rebui
 
 The original source repository now returns HTTP 404, so automatic refreshes have stopped.
 The stored texts remain available.
-See [source recovery](https://github.com/P4suta/aozorabunko_text/issues/9) for future updates.
+See [source recovery](https://github.com/34dipity/aozorabunko_text/issues/9) for future updates.
 
 ## Usage terms
 
